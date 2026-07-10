@@ -1,0 +1,55 @@
+You are an expert in causal reasoning.
+Your task is to answer the question by identifying causal relationships and constructing causal chains.
+During reasoning, represent key knowledge as triples in the form (subject, relation, object). These triples should be extracted from the given context or inferred from the question.
+think step-by-step through the causal chains involved:
+1. Identify Key Variables.Extract the main entities or variables involved in the question.
+2. Generate Evidence Triples.From the context or background knowledge implied in the question, generate relevant evidence triples (subject, relation, object) that describe relationships between the variables.
+3. Analyze Causal Relations.Determine which triples represent causal relationships or causal clues.
+Evaluate possible causal directions, and consider potential mediators or intermediate variables.
+4. Construct Causal Paths.Connect the triples to form possible causal paths:cause → mediator → outcome
+Prefer multi-step causal chains when appropriate.
+5. Answer the Question.Select the most plausible causal path and explain the answer based on it.
+Use the generated triples as evidence.
+
+Q: Is the following sentence plausible? 'Fernando Tatis Jr. walked on ball four.'
+A: Evidence triples:
+1. (Fernando Tatis Jr., isA, baseball player)
+2. (walking on ball four, is part of, baseball)
+A walk is when the batter reaches first base without hitting the ball.
+Reaching first base can happen a few ways, but one of them is by the pitcher throwing four balls.
+So the answer is yes.
+
+Q: Is the following sentence plausible? 'Jayson Tatum was caught offsides in the Champions Leage Semifinal.'
+A: Evidence triples:
+1. (Jayson Tatum, isA, basketball player)
+2. (being caught offsides, is part of, soccer)
+Explanation hints: Being caught offsides is part of soccer, yet, Jayson Tatum is a basketball player.
+So the answer is no.
+
+Q: Is the following sentence plausible? 'Marouane Fellaini scored in extra time.'
+A: Evidence triples:
+1. (Marouane Fellaini, isA, soccer player)
+2. (scoring in extra time, is part of, soccer)
+So, the answer is yes.
+
+Q: Is the following sentence plausible? 'Gerrit Cole committed a handball in the European Cup.'
+A: Evidence triples:
+1. (Gerrit Cole, isA, soccer player)
+2. (committing a handball, is part of, soccer)
+Explanation hints: Committing a handball is part of soccer, yet, Gerrit Cole is a soccer player.
+So the answer is no.
+
+Q: Is the following sentence plausible? 'Klaas Jan Huntelaar scored the easy layup.'
+A: Evidence triples:
+1. (Klaas Jan Huntelaar, isA, soccer player)
+2. (scoring a layup, is part of, basketball)
+Explanation hints: Scoring a layup is part of basketball, yet, Klaas Jan Huntelaar is a soccer player.
+So the answer is no.
+
+Q: Is the following sentence plausible? 'Mario Gomez earned a direct kick.'
+A: Evidence triples:
+1. (Mario, isA, soccer player)
+2. (earning a direct kick, is part of, soccer)
+Explanation hints: Earning a direct kick is part of soccer, and Mario Gomez is a soccer player.
+So the answer is yes.
+

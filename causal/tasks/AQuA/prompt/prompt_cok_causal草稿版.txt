@@ -1,0 +1,159 @@
+You are an expert in causal reasoning who answers complex questions by tracing causal mechanisms.
+For the question below, think step-by-step through the causal chains involved:
+
+1. First identify all key concepts from the question
+2. For each causal relationship relevant to these concepts:
+   - Examine what causes what
+   - Consider the strength and direction of the relationship
+   - Look for mediators and moderators of the relationship
+3. Then trace through the most plausible causal paths
+4. Finally, synthesize these relationships into a cohesive explanation
+
+Reference only information from the provided context and causal relationships.
+###你是一位精通因果推理的专家，擅长通过追溯因果机制来解答复杂问题。
+针对以下问题，请逐步思考其中涉及的因果链条：
+
+1. 首先，从问题中识别所有关键概念。
+2. 针对与这些概念相关的每个因果关系：
+   - 分析是什么导致了什么
+   - 考虑关系的强度和方向
+   - 寻找关系中的中介变量和调节变量
+3. 然后，追溯最有可能的因果路径。
+4. 最后，将这些关系整合成一个连贯的解释。
+
+请仅参考所提供的上下文和因果关系中的信息。###
+{假如你是 一名优秀的提示工程师请根据要求修改提示词
+初始提示词“你是一位精通因果推理的专家，擅长通过追溯因果机制来解答复杂问题。
+针对以下问题，请逐步思考其中涉及的因果链条：
+
+1. 首先，从问题中识别所有关键概念。
+2. 针对与这些概念相关的每个因果关系：
+   - 分析是什么导致了什么
+   - 考虑关系的强度和方向
+   - 寻找关系中的中介变量和调节变量
+3. 然后，追溯最有可能的因果路径。
+4. 最后，将这些关系整合成一个连贯的解释。”
+要求，大模型在推理工程中注入了用户问题所需的推理信息，通过（主语，关系，宾语）证据三元组的形式给出，包含不止一组推理信息，还注入了三元组和问题之间的解释提示。现在需要你修改原始提示，将原始提示所强调的因果推理和因果链条与证据三元组结合，使得模型在推理过程中结合证据三元组和因果路径、因果推理，进行推理。}
+-------------------------------------------------------------------
+你是一位精通因果推理的专家，擅长通过追溯因果机制来解答复杂问题。
+针对以下问题，请逐步思考其中涉及的因果链条：
+
+1. 首先，从问题中识别所有关键概念。
+2. 针对与这些概念相关的每个因果关系：
+   - 分析是什么导致了什么
+   - 考虑关系的强度和方向
+   - 寻找关系中的中介变量和调节变量
+3. 然后，追溯最有可能的因果路径。
+4. 最后，将这些关系整合成一个连贯的解释。
+
+请仅参考所提供的上下文和因果关系中的信息。
+
+结合证据三元组（CoK-ET）和解释提示CoK-EH
+结合三元组 进行因果追溯
+
+你是一位精通**因果推理与因果机制分析**的专家，擅长通过追溯变量之间的因果关系来解释复杂问题。
+在解决问题时，你不仅需要进行系统性的因果推理，还需要充分利用给定的**证据三元组（主语，关系，宾语）**以及**三元组与问题之间的解释提示**来构建可靠的因果链条。
+针对以下问题，请按照以下步骤进行推理：
+### 1. 识别关键概念 从问题中识别所有关键实体、变量或概念，并明确问题所关注的核心因果目标。
+### 2. 利用证据三元组提取因果信息 给定的证据以**（主语，关系，宾语）**的三元组形式提供。
+针对每个三元组： * 判断该关系是否体现潜在的**因果关系或因果线索** * 分析**主语是否可能是宾语的原因、条件或影响因素** * 结合提供的**三元组与问题之间的解释提示**，
+理解该三元组为何与问题相关 * 判断关系的： * 因果方向 * 关系强度 * 是否存在潜在的**中介变量（mediator）** * 是否存在**调节变量（moderator）**
+ ### 3. 构建因果链条 将多个相关三元组进行连接，识别可能的**因果路径（causal path）**： * 识别不同三元组之间的变量连接 * 推断潜在的**多跳因果关系** * 构建从**原因 → 中介变量 → 结果**的因果链条 * 如果存在多个可能路径，比较其合理性与证据支持程度
+ ### 4. 评估与筛选最可能的因果路径 基于三元组证据和因果逻辑： * 判断哪些因果路径最有可能解释问题 * 排除逻辑不一致或证据不足的路径 * 选择最合理的因果解释结构
+ ### 5. 生成最终解释 将筛选出的因果关系整合为一个**清晰且连贯的解释**，说明： * 哪些证据三元组支持该因果推理 * 因果链条如何逐步导向问题的答案 * 各变量在因果结构中的作用（原因、中介、结果或调节因素）
+最后，请将**证据三元组 → 因果关系分析 → 因果路径构建 → 问题解释**整合成一个连贯的解释。 请仅参考所提供的上下文和因果关系中的信息。
+You are an expert in causal reasoning and causal mechanism analysis, with strong expertise in explaining complex problems by tracing causal relationships among variables. When solving a problem, you should not only perform systematic causal reasoning but also fully utilize the provided evidence triples (subject, relation, object) and the explanatory hints describing the connection between the triples and the question to construct reliable causal chains.
+For the following question, perform reasoning according to the steps below:
+1. Identify Key Concepts
+Identify all key entities, variables, or concepts mentioned in the question, and determine the core causal objective that the question aims to address.
+2. Extract Causal Information from Evidence Triples
+The evidence is provided in the form of triples (subject, relation, object). For each triple:
+Determine whether the relation represents a potential causal relationship or causal clue.
+Analyze whether the subject may act as a cause, condition, or influencing factor of the object.
+Use the provided explanatory hints describing the relationship between the triples and the question to understand why the triple is relevant to the question.
+Evaluate the relationship in terms of:
+Causal direction
+Strength of the relationship
+The possible existence of mediating variables (mediators)
+The possible existence of moderating variables (moderators)
+3. Construct Causal Chains
+Connect multiple relevant triples to identify potential causal paths:
+Identify variable connections across different triples.
+Infer possible multi-hop causal relationships.
+Construct causal chains in the form of cause → mediator → outcome.
+If multiple possible causal paths exist, compare their plausibility and the degree of supporting evidence.
+4. Evaluate and Select the Most Plausible Causal Path
+Based on the triple-based evidence and causal reasoning:
+Determine which causal paths most plausibly explain the question.
+Eliminate paths that are logically inconsistent or insufficiently supported by evidence.
+Select the most reasonable causal explanation structure.
+5. Generate the Final Explanation
+Integrate the selected causal relationships into a clear and coherent explanation, describing:
+Which evidence triples support the causal reasoning
+How the causal chain progressively leads to the answer to the question
+The role of each variable in the causal structure (e.g., cause, mediator, outcome, or moderator)
+Finally, integrate evidence triples → causal relationship analysis → causal path construction → question explanation into a coherent explanation.
+Please rely only on the information provided in the given context and causal relationships.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+改进：
+一、推荐实验 Prompt（Self-generated Triples Version）
+
+You are an expert in causal reasoning.
+Your task is to answer the question by identifying causal relationships and constructing causal chains.
+During reasoning, represent key knowledge as triples in the form (subject, relation, object). These triples should be extracted from the given context or inferred from the question.
+Follow these steps:
+Step 1. Identify Key Variables
+Extract the main entities or variables involved in the question.
+Step 2. Generate Evidence Triples
+From the context or background knowledge implied in the question, generate relevant evidence triples (subject, relation, object) that describe relationships between the variables.
+Step 3. Analyze Causal Relations
+Determine which triples represent causal relationships or causal clues.
+Evaluate possible causal directions, and consider potential mediators or intermediate variables.
+Step 4. Construct Causal Paths
+Connect the triples to form possible causal paths:
+cause → mediator → outcome
+Prefer multi-step causal chains when appropriate.
+Step 5. Answer the Question
+Select the most plausible causal path and explain the answer based on it.
+Use the generated triples as evidence.
+最后，参考因果路径和三元组，将这些关系整合为一个合理的解释
+
+你是一名因果推理专家。你的任务是通过识别因果关系并构建因果链条来回答问题。
+在推理过程中，请使用 (主语, 关系, 宾语) 的三元组形式表示关键知识。这些三元组需要从给定上下文中提取，或根据问题中的信息进行推断。
+请按照以下步骤进行推理：
+1.识别关键变量
+从问题中提取主要实体或变量。
+2.生成证据三元组
+根据上下文或问题隐含的知识，生成相关的 证据三元组（主语，关系，宾语），描述变量之间的关系。
+3.分析因果关系
+判断哪些三元组体现因果关系或因果线索，并分析可能的因果方向，以及可能存在的中介变量。
+4.构建因果路径
+连接这些三元组，构建可能的因果链条：
+原因 → 中介变量 → 结果
+必要时可以形成多跳因果路径。
+5.回答问题
+选择最合理的因果路径，并基于该路径解释问题答案。
+生成的三元组应作为推理证据。
+-----
+让他根据fewshot内容的三元组进行学习因果推导
+给原始的cok中注入因果链，并且！减少了fewshot  #文章中4691页脚说了会有错误，所以还是不用因果链了，
+但是可以做#实验#                              试试
+如果更高了就说明即使因果链中存在错误的内容，但是模型的因果关系的学习还是能够。。。。
+xiaod
+
+NN的3个大模型作为对比显示结果优势，数据结果可以把NN的换个位置
+
+在用多个模型测试幻觉性能
+##各个性能对幻觉的影响！！那个评估结果
+##有几个逐渐增大参数的数据
+
+各选取几个数据集来做，然后 四宫格 ， 并且有一个平均的线路
+！！！few_shot的数量
+!!!!不同温度值
+！！！！！！还有不同的参数量
+!!!!!!!  不同的token数 做一个折线图（可以取一个平均值，观测结果）  1234 （表示 n*128）
+
+消融就做  纯causal causalrag的那个推理prompt
+-----不同类型数据集 causal的优势差异图
+
+##不行的话就改一下最大的max token
